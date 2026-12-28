@@ -1,0 +1,66 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "custom": false,
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "navy", "name": "Deep blue", "color": "#061a38" },
+        { "slug": "blue", "name": "Sky blue", "color": "#19a9e5" },
+        { "slug": "red", "name": "Red", "color": "#f5223b" },
+        { "slug": "paper", "name": "Paper", "color": "#f4f7fb" },
+        { "slug": "white", "name": "White", "color": "#ffffff" },
+        { "slug": "ink", "name": "Ink", "color": "#0b172a" }
+      ]
+    },
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1240px"
+    },
+    "spacing": {
+      "units": ["px", "rem", "vw", "%"]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "'Segoe UI', Arial, sans-serif",
+          "name": "Editorial sans",
+          "slug": "editorial"
+        },
+        {
+          "fontFamily": "Georgia, 'Times New Roman', serif",
+          "name": "Editorial serif",
+          "slug": "editorial-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#fbfaf7",
+      "text": "#202924"
+    },
+    "spacing": {
+      "blockGap": "1.4rem"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--editorial)",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--editorial-serif)",
+          "fontWeight": "700",
+          "lineHeight": "1.2"
+        }
+      },
+      "link": {
+        "color": { "text": "#08678f" }
+      }
+    }
+  }
+}

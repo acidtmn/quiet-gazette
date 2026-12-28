@@ -1,0 +1,17 @@
+/*
+Theme Name: Quiet Gazette
+Author: Kirill Aleksandrov
+Author URI: https://kodalexandrova.ru
+Description: Quiet Gazette is a classic WordPress theme for local newspapers, independent magazines and community blogs. Lead with a five-story grid, choose a featured category and let readers scan a scrollable news ticker. Set your logo, accent color and story count in the Customizer. The layout works with or without featured images. Search suggestions, keyboard navigation, threaded comments and a reading view are built in. No plugins or external fonts are required.
+Version: 1.1.1
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 8.2
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Text Domain: quiet-gazette
+Domain Path: /languages
+Tags: news, blog, two-columns, right-sidebar, custom-logo, custom-menu, custom-colors, featured-images, threaded-comments, translation-ready, wide-blocks
+*/
+
+/* Основные стили загружаются из assets/css/main.css, чтобы файл метаданных оставался компактным. */

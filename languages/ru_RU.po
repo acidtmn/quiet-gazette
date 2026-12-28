@@ -1,0 +1,404 @@
+# Copyright (C) 2026 Kirill Aleksandrov
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Quiet Gazette 1.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/quiet-gazette\n"
+"Last-Translator: Kirill Aleksandrov\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-28T14:03:06+00:00\n"
+"PO-Revision-Date: 2026-12-28 20:00+0600\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: quiet-gazette\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/customizer.php:15
+msgid "Quiet Gazette"
+msgstr "Quiet Gazette"
+
+#. Description of the theme
+#: style.css
+msgid "Quiet Gazette is a classic WordPress theme for local newspapers, independent magazines and community blogs. Lead with a five-story grid, choose a featured category and let readers scan a scrollable news ticker. Set your logo, accent color and story count in the Customizer. The layout works with or without featured images. Search suggestions, keyboard navigation, threaded comments and a reading view are built in. No plugins or external fonts are required."
+msgstr "«Quiet Gazette» — классическая тема WordPress для городских изданий, независимых журналов и блогов. На главной есть подборка из пяти материалов и прокручиваемая строка новостей. В настройках можно выбрать рубрику, логотип, цвет и число записей. Карточки работают с изображениями и без них. Встроены подсказки поиска, навигация с клавиатуры и древовидные комментарии. Плагины и внешние шрифты не требуются."
+
+#. Author of the theme
+#: style.css
+#: footer.php:30
+msgid "Kirill Aleksandrov"
+msgstr "Кирилл Александров"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://kodalexandrova.ru"
+msgstr "https://kodalexandrova.ru"
+
+#: 404.php:12
+msgid "We couldn’t find that page"
+msgstr "Похоже, такой страницы больше нет"
+
+#: 404.php:13
+msgid "Check the address, search the site or return to the latest stories."
+msgstr "Проверьте адрес, воспользуйтесь поиском или вернитесь к свежим новостям."
+
+#: 404.php:15
+msgid "Back to home"
+msgstr "На главную"
+
+#. translators: %s - число комментариев.
+#: comments.php:17
+#, php-format
+msgid "Comments: %s"
+msgstr "Комментарии: %s"
+
+#: comments.php:39
+msgid "Comments are closed."
+msgstr "Обсуждение закрыто."
+
+#: footer.php:14
+msgid "Footer navigation"
+msgstr "Навигация в подвале"
+
+#: footer.php:22
+msgid "Publication channels"
+msgstr "Каналы издания"
+
+#: footer.php:30
+msgid "Quiet Gazette theme"
+msgstr "Тема «Quiet Gazette»"
+
+#: front-page.php:38
+#: home.php:10
+#: template-parts/components/ticker.php:9
+msgid "Latest stories"
+msgstr "Последние новости"
+
+#: front-page.php:51
+#: inc/template-tags.php:124
+msgid "Previous"
+msgstr "Назад"
+
+#: front-page.php:52
+#: inc/template-tags.php:125
+msgid "Next"
+msgstr "Дальше"
+
+#: front-page.php:61
+msgid "News pages"
+msgstr "Страницы новостей"
+
+#: front-page.php:66
+msgid "No stories yet."
+msgstr "Публикаций пока нет."
+
+#: header.php:24
+msgid "All channels"
+msgstr "Все каналы"
+
+#: header.php:44
+msgid "Menu"
+msgstr "Меню"
+
+#: header.php:46
+msgid "Main navigation"
+msgstr "Основная навигация"
+
+#: header.php:49
+msgid "Open search"
+msgstr "Открыть поиск"
+
+#: header.php:51
+msgid "Subscribe"
+msgstr "Подписаться"
+
+#: header.php:58
+msgid "Search the journal"
+msgstr "Поиск по сайту"
+
+#: header.php:59
+msgid "Close search"
+msgstr "Закрыть поиск"
+
+#: header.php:68
+msgid "Close subscription options"
+msgstr "Закрыть выбор канала"
+
+#: header.php:69
+msgid "Ways to subscribe"
+msgstr "Способы подписки"
+
+#: header.php:70
+#: template-parts/components/subscribe-block.php:14
+msgid "Add the feed URL to your RSS reader."
+msgstr "Скопируйте адрес RSS-ленты в приложение для чтения новостей."
+
+#: header.php:70
+msgid "Choose where to read new stories."
+msgstr "Новые материалы там, где удобно читать вам."
+
+#: home.php:11
+msgid "Stories from the newsroom, most recent first."
+msgstr "Свежие материалы редакции в хронологическом порядке."
+
+#: home.php:26
+msgid "No stories yet"
+msgstr "Публикаций пока нет"
+
+#: home.php:27
+msgid "Your first story will appear here."
+msgstr "Редакционная лента готова к первому материалу."
+
+#: inc/accessibility.php:12
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+#: inc/accessibility.php:50
+msgid "Table"
+msgstr "Таблица"
+
+#: inc/customizer.php:20
+msgid "Social profiles"
+msgstr "Социальные сети"
+
+#: inc/customizer.php:21
+msgid "Enter the public URL of each profile or channel. Leave unused fields empty."
+msgstr "Укажите полные адреса публичных профилей или каналов. Ненужные поля оставьте пустыми."
+
+#. translators: %s: social network name.
+#: inc/customizer.php:35
+#, php-format
+msgid "%s URL"
+msgstr "Ссылка на %s"
+
+#: inc/customizer.php:42
+msgid "Show the RSS feed"
+msgstr "Показывать RSS"
+
+#: inc/customizer.php:43
+msgid "Show subscription options on the homepage"
+msgstr "Показывать блок каналов на главной"
+
+#: inc/customizer.php:44
+msgid "Show the news ticker"
+msgstr "Показывать строку «Сейчас»"
+
+#: inc/customizer.php:45
+msgid "Show the lead stories on the homepage"
+msgstr "Показывать главную сетку новостей"
+
+#: inc/customizer.php:46
+msgid "Stories per homepage"
+msgstr "Количество записей на главной"
+
+#: inc/customizer.php:47
+msgid "Show the theme credit in the footer"
+msgstr "Показывать автора темы в подвале"
+
+#: inc/customizer.php:62
+msgid "All categories"
+msgstr "Все рубрики"
+
+#: inc/customizer.php:69
+msgid "Lead stories category"
+msgstr "Рубрика главного блока"
+
+#: inc/customizer.php:76
+msgid "Accent color"
+msgstr "Цвет акцента"
+
+#: inc/enqueue.php:50
+msgid "Open submenu"
+msgstr "Открыть подменю"
+
+#: inc/enqueue.php:59
+msgid "Searching…"
+msgstr "Ищем материалы…"
+
+#: inc/enqueue.php:60
+msgid "No matches. Try a different search."
+msgstr "Ничего не найдено. Попробуйте изменить запрос."
+
+#: inc/enqueue.php:61
+msgid "Suggestions are unavailable. Select Search to see all results."
+msgstr "Подсказки недоступны. Нажмите «Найти», чтобы увидеть все результаты."
+
+#: inc/enqueue.php:62
+msgid "Story"
+msgstr "Новость"
+
+#: inc/enqueue.php:63
+msgid "Page"
+msgstr "Страница"
+
+#: inc/options.php:61
+msgid "Enter a full http:// or https:// address, or leave this field empty."
+msgstr "Укажите полный адрес с http:// или https:// либо оставьте поле пустым."
+
+#: inc/setup.php:38
+msgid "Primary menu"
+msgstr "Основное меню"
+
+#: inc/setup.php:39
+msgid "Footer menu"
+msgstr "Меню в подвале"
+
+#: inc/template-tags.php:126
+msgid "Posts navigation"
+msgstr "Навигация по материалам"
+
+#: inc/template-tags.php:135
+msgid "Home"
+msgstr "Главное"
+
+#: inc/template-tags.php:142
+msgid "Latest"
+msgstr "Последние"
+
+#: index.php:24
+msgid "No stories found."
+msgstr "Материалы не найдены."
+
+#. translators: %s - текст поискового запроса.
+#: search.php:14
+#, php-format
+msgid "Search results for “%s”"
+msgstr "Результаты для «%s»"
+
+#: searchform.php:9
+msgid "Search this site"
+msgstr "Поиск по сайту"
+
+#: searchform.php:10
+msgid "Enter a word or phrase…"
+msgstr "Введите слово или фразу…"
+
+#: searchform.php:12
+msgid "Search"
+msgstr "Найти"
+
+#: single.php:14
+msgid "Back to the feed"
+msgstr "Вернуться к ленте"
+
+#. translators: %d: Estimated reading time in minutes.
+#: single.php:23
+#, php-format
+msgid "%d min read"
+msgstr "%d мин. чтения"
+
+#: single.php:41
+msgid "Tags:"
+msgstr "Метки:"
+
+#: template-parts/components/hero-grid.php:9
+msgid "Top stories"
+msgstr "Главные новости"
+
+#: template-parts/components/hero-grid.php:31
+msgid "Your lead stories will appear here"
+msgstr "Здесь появятся главные новости"
+
+#: template-parts/components/hero-grid.php:32
+msgid "Publish your first post to start the feed."
+msgstr "Свежие материалы появятся здесь после первой публикации."
+
+#: template-parts/components/sidebar.php:16
+msgid "More to explore"
+msgstr "Дополнительные материалы"
+
+#: template-parts/components/sidebar.php:19
+msgid "Most discussed"
+msgstr "Обсуждают"
+
+#: template-parts/components/sidebar.php:19
+msgid "Recent stories"
+msgstr "Свежие материалы"
+
+#: template-parts/components/sidebar.php:31
+msgid "This list will appear once you publish a story."
+msgstr "Список сформируется после первых публикаций."
+
+#: template-parts/components/sidebar.php:38
+msgid "Sections"
+msgstr "Разделы"
+
+#: template-parts/components/subscribe-block.php:13
+msgid "Follow the journal"
+msgstr "Читайте новости там, где удобно"
+
+#: template-parts/components/subscribe-block.php:14
+msgid "Choose how to receive new stories."
+msgstr "Следите за новыми публикациями в любимом канале."
+
+#: template-parts/components/ticker.php:11
+msgid "Now"
+msgstr "Сейчас"
+
+#: template-parts/components/ticker.php:21
+msgid "Your headlines will appear here"
+msgstr "Редакционная лента готова к первым публикациям"
+
+#: template-parts/content/archive-loop.php:20
+msgid "No results for this search"
+msgstr "По этому запросу ничего не найдено"
+
+#: template-parts/content/archive-loop.php:21
+msgid "Check the spelling or try different words."
+msgstr "Проверьте написание или попробуйте другие слова."
+
+#: template-parts/content/archive-loop.php:23
+msgid "Nothing here yet"
+msgstr "Здесь пока нет материалов"
+
+#: template-parts/content/archive-loop.php:24
+msgid "Try another section or return to the homepage."
+msgstr "Попробуйте выбрать другой раздел или перейти на главную."
+
+#: template-parts/content/related.php:15
+msgid "More in this section"
+msgstr "Ещё по теме"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Deep blue"
+msgstr "Глубокий синий"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Sky blue"
+msgstr "Голубой"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Red"
+msgstr "Красный"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr "Бумага"
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr "Белый"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr "Текст"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Editorial sans"
+msgstr "Редакционный гротеск"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Editorial serif"
+msgstr "Редакционная антиква"

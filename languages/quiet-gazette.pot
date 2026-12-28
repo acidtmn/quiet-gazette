@@ -1,0 +1,402 @@
+# Copyright (C) 2026 Kirill Aleksandrov
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Quiet Gazette 1.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/quiet-gazette\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-28T14:49:23+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: quiet-gazette\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/customizer.php:15
+msgid "Quiet Gazette"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Quiet Gazette is a classic WordPress theme for local newspapers, independent magazines and community blogs. Lead with a five-story grid, choose a featured category and let readers scan a scrollable news ticker. Set your logo, accent color and story count in the Customizer. The layout works with or without featured images. Search suggestions, keyboard navigation, threaded comments and a reading view are built in. No plugins or external fonts are required."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+#: footer.php:30
+msgid "Kirill Aleksandrov"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://kodalexandrova.ru"
+msgstr ""
+
+#: 404.php:12
+msgid "We couldn’t find that page"
+msgstr ""
+
+#: 404.php:13
+msgid "Check the address, search the site or return to the latest stories."
+msgstr ""
+
+#: 404.php:15
+msgid "Back to home"
+msgstr ""
+
+#. translators: %s - число комментариев.
+#: comments.php:17
+#, php-format
+msgid "Comments: %s"
+msgstr ""
+
+#: comments.php:39
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:14
+msgid "Footer navigation"
+msgstr ""
+
+#: footer.php:22
+msgid "Publication channels"
+msgstr ""
+
+#: footer.php:30
+msgid "Quiet Gazette theme"
+msgstr ""
+
+#: front-page.php:38
+#: home.php:10
+#: template-parts/components/ticker.php:9
+msgid "Latest stories"
+msgstr ""
+
+#: front-page.php:51
+#: inc/template-tags.php:124
+msgid "Previous"
+msgstr ""
+
+#: front-page.php:52
+#: inc/template-tags.php:125
+msgid "Next"
+msgstr ""
+
+#: front-page.php:61
+msgid "News pages"
+msgstr ""
+
+#: front-page.php:66
+msgid "No stories yet."
+msgstr ""
+
+#: header.php:24
+msgid "All channels"
+msgstr ""
+
+#: header.php:44
+msgid "Menu"
+msgstr ""
+
+#: header.php:46
+msgid "Main navigation"
+msgstr ""
+
+#: header.php:49
+msgid "Open search"
+msgstr ""
+
+#: header.php:51
+msgid "Subscribe"
+msgstr ""
+
+#: header.php:58
+msgid "Search the journal"
+msgstr ""
+
+#: header.php:59
+msgid "Close search"
+msgstr ""
+
+#: header.php:68
+msgid "Close subscription options"
+msgstr ""
+
+#: header.php:69
+msgid "Ways to subscribe"
+msgstr ""
+
+#: header.php:70
+#: template-parts/components/subscribe-block.php:14
+msgid "Add the feed URL to your RSS reader."
+msgstr ""
+
+#: header.php:70
+msgid "Choose where to read new stories."
+msgstr ""
+
+#: home.php:11
+msgid "Stories from the newsroom, most recent first."
+msgstr ""
+
+#: home.php:26
+msgid "No stories yet"
+msgstr ""
+
+#: home.php:27
+msgid "Your first story will appear here."
+msgstr ""
+
+#: inc/accessibility.php:12
+msgid "Skip to content"
+msgstr ""
+
+#: inc/accessibility.php:50
+msgid "Table"
+msgstr ""
+
+#: inc/customizer.php:20
+msgid "Social profiles"
+msgstr ""
+
+#: inc/customizer.php:21
+msgid "Enter the public URL of each profile or channel. Leave unused fields empty."
+msgstr ""
+
+#. translators: %s: social network name.
+#: inc/customizer.php:35
+#, php-format
+msgid "%s URL"
+msgstr ""
+
+#: inc/customizer.php:42
+msgid "Show the RSS feed"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Show subscription options on the homepage"
+msgstr ""
+
+#: inc/customizer.php:44
+msgid "Show the news ticker"
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Show the lead stories on the homepage"
+msgstr ""
+
+#: inc/customizer.php:46
+msgid "Stories per homepage"
+msgstr ""
+
+#: inc/customizer.php:47
+msgid "Show the theme credit in the footer"
+msgstr ""
+
+#: inc/customizer.php:62
+msgid "All categories"
+msgstr ""
+
+#: inc/customizer.php:69
+msgid "Lead stories category"
+msgstr ""
+
+#: inc/customizer.php:76
+msgid "Accent color"
+msgstr ""
+
+#: inc/enqueue.php:50
+msgid "Open submenu"
+msgstr ""
+
+#: inc/enqueue.php:59
+msgid "Searching…"
+msgstr ""
+
+#: inc/enqueue.php:60
+msgid "No matches. Try a different search."
+msgstr ""
+
+#: inc/enqueue.php:61
+msgid "Suggestions are unavailable. Select Search to see all results."
+msgstr ""
+
+#: inc/enqueue.php:62
+msgid "Story"
+msgstr ""
+
+#: inc/enqueue.php:63
+msgid "Page"
+msgstr ""
+
+#: inc/options.php:61
+msgid "Enter a full http:// or https:// address, or leave this field empty."
+msgstr ""
+
+#: inc/setup.php:38
+msgid "Primary menu"
+msgstr ""
+
+#: inc/setup.php:39
+msgid "Footer menu"
+msgstr ""
+
+#: inc/template-tags.php:126
+msgid "Posts navigation"
+msgstr ""
+
+#: inc/template-tags.php:135
+msgid "Home"
+msgstr ""
+
+#: inc/template-tags.php:142
+msgid "Latest"
+msgstr ""
+
+#: index.php:24
+msgid "No stories found."
+msgstr ""
+
+#. translators: %s - текст поискового запроса.
+#: search.php:14
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#: searchform.php:9
+msgid "Search this site"
+msgstr ""
+
+#: searchform.php:10
+msgid "Enter a word or phrase…"
+msgstr ""
+
+#: searchform.php:12
+msgid "Search"
+msgstr ""
+
+#: single.php:14
+msgid "Back to the feed"
+msgstr ""
+
+#. translators: %d: Estimated reading time in minutes.
+#: single.php:23
+#, php-format
+msgid "%d min read"
+msgstr ""
+
+#: single.php:41
+msgid "Tags:"
+msgstr ""
+
+#: template-parts/components/hero-grid.php:9
+msgid "Top stories"
+msgstr ""
+
+#: template-parts/components/hero-grid.php:31
+msgid "Your lead stories will appear here"
+msgstr ""
+
+#: template-parts/components/hero-grid.php:32
+msgid "Publish your first post to start the feed."
+msgstr ""
+
+#: template-parts/components/sidebar.php:16
+msgid "More to explore"
+msgstr ""
+
+#: template-parts/components/sidebar.php:19
+msgid "Most discussed"
+msgstr ""
+
+#: template-parts/components/sidebar.php:19
+msgid "Recent stories"
+msgstr ""
+
+#: template-parts/components/sidebar.php:31
+msgid "This list will appear once you publish a story."
+msgstr ""
+
+#: template-parts/components/sidebar.php:38
+msgid "Sections"
+msgstr ""
+
+#: template-parts/components/subscribe-block.php:13
+msgid "Follow the journal"
+msgstr ""
+
+#: template-parts/components/subscribe-block.php:14
+msgid "Choose how to receive new stories."
+msgstr ""
+
+#: template-parts/components/ticker.php:11
+msgid "Now"
+msgstr ""
+
+#: template-parts/components/ticker.php:21
+msgid "Your headlines will appear here"
+msgstr ""
+
+#: template-parts/content/archive-loop.php:20
+msgid "No results for this search"
+msgstr ""
+
+#: template-parts/content/archive-loop.php:21
+msgid "Check the spelling or try different words."
+msgstr ""
+
+#: template-parts/content/archive-loop.php:23
+msgid "Nothing here yet"
+msgstr ""
+
+#: template-parts/content/archive-loop.php:24
+msgid "Try another section or return to the homepage."
+msgstr ""
+
+#: template-parts/content/related.php:15
+msgid "More in this section"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Deep blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Sky blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Red"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Editorial sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Editorial serif"
+msgstr ""
