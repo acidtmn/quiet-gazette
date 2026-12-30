@@ -44,4 +44,7 @@ $tl_theme_sections      = get_terms(
             </div>
         </section>
     <?php endif; ?>
+    <?php if ( is_active_sidebar( 'quiet-gazette-news' ) ) : ?>
+        <?php dynamic_sidebar( 'quiet-gazette-news' ); ?>
+    <?php endif; ?>
 </aside>

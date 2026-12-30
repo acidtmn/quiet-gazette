@@ -5,7 +5,7 @@ Author URI: https://kodalexandrova.ru
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.1.1
+Stable tag: 1.2.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -26,8 +26,13 @@ Use the block editor for articles, pages, quotations, tables and galleries. Text
 5. In Appearance > Menus, assign the Primary menu and Footer menu. Without a primary menu the theme links to the homepage, categories and the latest stories.
 6. Open Appearance > Customize > Quiet Gazette to choose the lead category and the number of stories per page. Adjust the accent in Colors.
 7. In Appearance > Customize > Social profiles, add the web addresses of the accounts you want to show. Leave the other fields empty.
+8. In Appearance > Widgets, add optional blocks to News sidebar. Use Header Image and Background Image in the Customizer for a banner and a backdrop around the newspaper on large screens.
 
 == Frequently Asked Questions ==
+
+= How do I use the block editor? =
+
+In the post or page editor, open the inserter, choose Patterns and select Quiet Gazette. Insert News in brief, Interview with a source or Community timetable, then replace the example text. Choose Story lead for a paragraph, Interview for a quote, News brief for a group or Timetable for a table in the block Styles panel. Wide and full widths use the available column, keeping the sidebar clear on posts. Quiet Gazette is a classic theme with block editing for content and widgets. Layout templates use PHP.
 
 = How do I reproduce the front page? =
 
@@ -62,6 +67,11 @@ Back up your site before updating. Use Additional CSS or a child theme for custo
 Yes. The theme is distributed under GPL v2 or later. It has no paid feature unlocks or site limit. Site owners retain responsibility for the rights to their own content.
 
 == Changelog ==
+
+= 1.2.0 =
+* Added three newsroom patterns, four block styles and core block styling for the editor and site.
+* Matched paragraph widths and typography, made lead styling optional and fixed wide and full block alignment.
+* Added a widget area below the news lists, an optional header image and a background for the outer margins.
 
 = 1.1.1 =
 * Added optional links for 16 social networks alongside the built-in RSS feed.

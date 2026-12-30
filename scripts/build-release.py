@@ -37,7 +37,8 @@ def build():
             files.append(file)
     names = {f.relative_to(ROOT).as_posix() for f in files}
     if not {"index.php", "functions.php", "languages/quiet-gazette.pot", "languages/ru_RU.po",
-            "languages/ru_RU.mo", "assets/css/main.css"}.issubset(names):
+            "languages/ru_RU.mo", "assets/css/main.css", "assets/css/blocks.css",
+            "assets/css/editor-style.css", "inc/blocks.php"}.issubset(names):
         raise ValueError("Missing theme files")
     OUTPUT.mkdir(exist_ok=True)
     archive = OUTPUT / f"{SLUG}-{version}.zip"

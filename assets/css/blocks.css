@@ -1,0 +1,57 @@
+/* The same styles load in Gutenberg and on the public site. */
+.wp-block-button:not(.is-style-outline) .wp-element-button:not(.has-background) {
+    background-color: var(--nbs-blue, #19a9e5);
+    color: var(--tl-accent-text, #000);
+}
+
+p.is-style-quiet-gazette-lead {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.375rem, 2.3vw, 1.625rem);
+    line-height: 1.5;
+    text-wrap: pretty;
+}
+
+.wp-block-quote.is-style-quiet-gazette-voice {
+    padding: 1.4rem 0;
+    margin-block: 2rem;
+    border: 0;
+    border-block: 1px solid var(--nbs-blue-dark, #08678f);
+    font: italic clamp(1.5rem, 2.4vw, 1.875rem)/1.4 Georgia, "Times New Roman", serif;
+}
+.wp-block-quote.is-style-quiet-gazette-voice > p { margin-block: 0 .6em; }
+.wp-block-quote.is-style-quiet-gazette-voice cite {
+    display: block;
+    color: inherit;
+    font: 600 15px/1.5 "Segoe UI", Arial, sans-serif;
+}
+
+.wp-block-group.is-style-quiet-gazette-brief {
+    padding-block: 1.25rem;
+    border-block: 1px solid #d6d9d2;
+    font: 17px/1.65 "Segoe UI", Arial, sans-serif;
+}
+.wp-block-group.is-style-quiet-gazette-brief > :is(h2,h3) {
+    margin-block: 0 .5rem;
+    font: bold 1.5rem/1.25 Georgia, "Times New Roman", serif;
+}
+.wp-block-group.is-style-quiet-gazette-brief > p { margin-block: .5rem 0; }
+
+.wp-block-table.is-style-quiet-gazette-schedule table {
+    font: 17px/1.5 "Segoe UI", Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+    border-collapse: collapse;
+}
+.wp-block-table.is-style-quiet-gazette-schedule thead { border-bottom: 2px solid; }
+.wp-block-table.is-style-quiet-gazette-schedule :is(th,td) {
+    padding: .75rem .25rem;
+    vertical-align: top;
+    text-align: start;
+    border: 0;
+    border-bottom: 1px solid #d6d9d2;
+    overflow-wrap: anywhere;
+}
+.wp-block-table.is-style-quiet-gazette-schedule :is(th,td):first-child {
+    width: 28%;
+    font-weight: 600;
+    padding-inline-end: .75rem;
+}

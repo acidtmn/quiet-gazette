@@ -17,7 +17,7 @@
     },
     "layout": {
       "contentSize": "760px",
-      "wideSize": "1240px"
+      "wideSize": "1040px"
     },
     "spacing": {
       "units": ["px", "rem", "vw", "%"]

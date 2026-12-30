@@ -2,7 +2,7 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Quiet Gazette 1.1.1\n"
+"Project-Id-Version: Quiet Gazette 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/quiet-gazette\n"
 "Last-Translator: Kirill Aleksandrov\n"
 "Language-Team: Russian\n"
@@ -11,16 +11,22 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-28T14:03:06+00:00\n"
-"PO-Revision-Date: 2026-12-28 20:00+0600\n"
+"POT-Creation-Date: 2026-12-30T13:39:13+00:00\n"
+"PO-Revision-Date: 2026-12-30 13:40+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: quiet-gazette\n"
 
 #. Theme Name of the theme
 #: style.css
+#: inc/blocks.php:28
 #: inc/customizer.php:15
 msgid "Quiet Gazette"
 msgstr "Quiet Gazette"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/acidtmn/quiet-gazette"
+msgstr "https://github.com/acidtmn/quiet-gazette"
 
 #. Description of the theme
 #: style.css
@@ -96,48 +102,48 @@ msgstr "Страницы новостей"
 msgid "No stories yet."
 msgstr "Публикаций пока нет."
 
-#: header.php:24
+#: header.php:25
 msgid "All channels"
 msgstr "Все каналы"
 
-#: header.php:44
+#: header.php:45
 msgid "Menu"
 msgstr "Меню"
 
-#: header.php:46
+#: header.php:47
 msgid "Main navigation"
 msgstr "Основная навигация"
 
-#: header.php:49
+#: header.php:50
 msgid "Open search"
 msgstr "Открыть поиск"
 
-#: header.php:51
+#: header.php:52
 msgid "Subscribe"
 msgstr "Подписаться"
 
-#: header.php:58
+#: header.php:59
 msgid "Search the journal"
 msgstr "Поиск по сайту"
 
-#: header.php:59
+#: header.php:60
 msgid "Close search"
 msgstr "Закрыть поиск"
 
-#: header.php:68
+#: header.php:69
 msgid "Close subscription options"
 msgstr "Закрыть выбор канала"
 
-#: header.php:69
+#: header.php:70
 msgid "Ways to subscribe"
 msgstr "Способы подписки"
 
-#: header.php:70
+#: header.php:71
 #: template-parts/components/subscribe-block.php:14
 msgid "Add the feed URL to your RSS reader."
 msgstr "Скопируйте адрес RSS-ленты в приложение для чтения новостей."
 
-#: header.php:70
+#: header.php:71
 msgid "Choose where to read new stories."
 msgstr "Новые материалы там, где удобно читать вам."
 
@@ -160,6 +166,74 @@ msgstr "Перейти к содержимому"
 #: inc/accessibility.php:50
 msgid "Table"
 msgstr "Таблица"
+
+#: inc/blocks.php:19
+msgid "Story lead"
+msgstr "Лид статьи"
+
+#: inc/blocks.php:20
+msgid "Interview"
+msgstr "Интервью"
+
+#: inc/blocks.php:21
+msgid "News brief"
+msgstr "Короткая новость"
+
+#: inc/blocks.php:22
+msgid "Timetable"
+msgstr "Расписание"
+
+#: inc/blocks.php:33
+msgid "News in brief"
+msgstr "Новости коротко"
+
+#: inc/blocks.php:37
+msgid "The market moves to the quay"
+msgstr "Рынок переезжает на набережную"
+
+#: inc/blocks.php:41
+msgid "On Saturday the fruit stalls will open beside the ferry terminal at eight. The bakers will stay in the covered hall."
+msgstr "В субботу в восемь утра у паромного причала откроются фруктовые ряды. Пекари останутся в крытом павильоне."
+
+#: inc/blocks.php:50
+msgid "Interview with a source"
+msgstr "Интервью с героем материала"
+
+#: inc/blocks.php:53
+msgid "At dawn, the first person on the pier is the keeper of the harbour clock."
+msgstr "На рассвете первой на пирс приходит смотрительница портовых часов."
+
+#: inc/blocks.php:58
+msgid "I used to set my watch by the first boat. Now the crew sets theirs by the clock."
+msgstr "Раньше я сверяла часы по первому парому. Теперь команда сверяет свои часы по моим."
+
+#: inc/blocks.php:59
+msgid "Ada Bell, clock keeper"
+msgstr "Ада Белл, смотрительница часов"
+
+#: inc/blocks.php:67
+msgid "Community timetable"
+msgstr "Городская афиша"
+
+#: inc/blocks.php:70
+msgid "Saturday on the waterfront"
+msgstr "Суббота на набережной"
+
+#: inc/blocks.php:74
+msgid "Time"
+msgstr "Время"
+
+#: inc/blocks.php:74
+msgid "Event"
+msgstr "Событие"
+
+#: inc/blocks.php:74
+msgid "Walking tour of the old port"
+msgstr "Пешая экскурсия по старому порту"
+
+#: inc/blocks.php:74
+msgid "Boatbuilding workshop"
+msgstr "Мастер-класс по строительству лодок"
 
 #: inc/customizer.php:20
 msgid "Social profiles"
@@ -211,27 +285,27 @@ msgstr "Рубрика главного блока"
 msgid "Accent color"
 msgstr "Цвет акцента"
 
-#: inc/enqueue.php:50
+#: inc/enqueue.php:57
 msgid "Open submenu"
 msgstr "Открыть подменю"
 
-#: inc/enqueue.php:59
+#: inc/enqueue.php:66
 msgid "Searching…"
 msgstr "Ищем материалы…"
 
-#: inc/enqueue.php:60
+#: inc/enqueue.php:67
 msgid "No matches. Try a different search."
 msgstr "Ничего не найдено. Попробуйте изменить запрос."
 
-#: inc/enqueue.php:61
+#: inc/enqueue.php:68
 msgid "Suggestions are unavailable. Select Search to see all results."
 msgstr "Подсказки недоступны. Нажмите «Найти», чтобы увидеть все результаты."
 
-#: inc/enqueue.php:62
+#: inc/enqueue.php:69
 msgid "Story"
 msgstr "Новость"
 
-#: inc/enqueue.php:63
+#: inc/enqueue.php:70
 msgid "Page"
 msgstr "Страница"
 
@@ -239,13 +313,21 @@ msgstr "Страница"
 msgid "Enter a full http:// or https:// address, or leave this field empty."
 msgstr "Укажите полный адрес с http:// или https:// либо оставьте поле пустым."
 
-#: inc/setup.php:38
+#: inc/setup.php:49
 msgid "Primary menu"
 msgstr "Основное меню"
 
-#: inc/setup.php:39
+#: inc/setup.php:50
 msgid "Footer menu"
 msgstr "Меню в подвале"
+
+#: inc/setup.php:65
+msgid "News sidebar"
+msgstr "Боковая колонка новостей"
+
+#: inc/setup.php:67
+msgid "Below the story list and sections on news, archive and article pages."
+msgstr "Под списком новостей и рубриками в ленте, архивах и статьях."
 
 #: inc/template-tags.php:126
 msgid "Posts navigation"

@@ -2,7 +2,7 @@
 
 A free classic WordPress theme for local newspapers, independent magazines and community blogs. Put one lead story and four shorter headlines at the top of the page, then let readers catch up in chronological order.
 
-**[Download Quiet Gazette 1.1.1](https://github.com/acidtmn/quiet-gazette/releases/download/v1.1.1/quiet-gazette-1.1.1.zip)** · [SHA-256](https://github.com/acidtmn/quiet-gazette/releases/download/v1.1.1/quiet-gazette-1.1.1.zip.sha256) · [Releases](https://github.com/acidtmn/quiet-gazette/releases) · [Report an issue](https://github.com/acidtmn/quiet-gazette/issues)
+**[Download Quiet Gazette 1.2.0](https://github.com/acidtmn/quiet-gazette/releases/download/v1.2.0/quiet-gazette-1.2.0.zip)** · [SHA-256](https://github.com/acidtmn/quiet-gazette/releases/download/v1.2.0/quiet-gazette-1.2.0.zip.sha256) · [Releases](https://github.com/acidtmn/quiet-gazette/releases) · [Report an issue](https://github.com/acidtmn/quiet-gazette/issues)
 
 ![Quiet Gazette front page with a lighthouse feature, four shorter stories and a headline ticker](screenshot.jpg)
 
@@ -14,6 +14,14 @@ Choose the latest five stories or a single lead category. The main feed skips th
 - Write in the WordPress block editor. Text-only stories, galleries, tables, quotations and threaded comments use standard WordPress content.
 - Search suggestions use your site's public REST endpoint. The ordinary search form also works with JavaScript disabled.
 - English is the source language. Russian is bundled. The theme uses local system fonts and requires no plugins, activation or account.
+
+## Block editing in 1.2.0
+
+Open **Patterns → Quiet Gazette** in the inserter for a short news item, an interview or a community timetable. Each uses core blocks. Under **Styles**, try **Story lead** on a paragraph, **Interview** on a quote, **Timetable** on a table or **News brief** on a group. The wide and full alignments stay inside the available column on article pages.
+
+**Appearance → Widgets → News sidebar** accepts additional blocks below the existing story and section lists. The Customizer offers a header image and a background around the newspaper on wide screens. Site templates remain PHP templates.
+
+[View a page with all three patterns on desktop](docs/images/patterns-desktop.png) · [View the same page on mobile](docs/images/patterns-mobile.png)
 
 ## Screenshots
 
@@ -27,7 +35,7 @@ Choose the latest five stories or a single lead category. The main feed skips th
 
 Requires WordPress 6.6 or later and PHP 8.2 or later. This is a classic PHP theme with block editor support.
 
-1. Download **quiet-gazette-1.1.1.zip** from the release assets. The automatic GitHub source archives also contain development files.
+1. Download **quiet-gazette-1.2.0.zip** from the release assets. The automatic GitHub source archives also contain development files.
 2. Go to **Appearance → Themes → Add New Theme → Upload Theme**, upload the ZIP and activate Quiet Gazette.
 3. Add your site title and logo in **Appearance → Customize → Site Identity**. Set the accent in **Colors**.
 4. Under **Quiet Gazette**, select a lead category, choose the feed length and decide which homepage sections to display.

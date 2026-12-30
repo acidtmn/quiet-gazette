@@ -15,6 +15,7 @@ $tl_theme_channels = tl_theme_get_channels();
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 
+<div class="tl-publication">
 <header class="nbs-site-header">
     <div class="nbs-topbar">
         <div class="nbs-shell nbs-topbar-inner">
@@ -73,6 +74,11 @@ $tl_theme_channels = tl_theme_get_channels();
             </div>
         <?php endif; ?>
     </div>
+    <?php if ( has_header_image() ) : ?>
+        <div class="nbs-shell tl-header-image">
+            <?php the_header_image_tag(); ?>
+        </div>
+    <?php endif; ?>
 </header>
 <?php if ( get_theme_mod( 'tl_theme_show_ticker', true ) ) { get_template_part( 'template-parts/components/ticker' ); } ?>
 <main id="content" class="nbs-site-content" tabindex="-1">

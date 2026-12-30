@@ -27,10 +27,11 @@ if ( ! defined( 'ABSPATH' ) ) {
     <div class="nbs-shell nbs-footer-bottom">
         <span>© <?php echo esc_html( wp_date( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?></span>
         <?php if ( get_theme_mod( 'tl_theme_show_credit', true ) ) : ?>
-            <span><?php esc_html_e( 'Quiet Gazette theme', 'quiet-gazette' ); ?> · <a href="https://kodalexandrova.ru" rel="author"><?php esc_html_e( 'Kirill Aleksandrov', 'quiet-gazette' ); ?></a></span>
+            <span><?php esc_html_e( 'Quiet Gazette theme', 'quiet-gazette' ); ?> · <a href="<?php echo esc_url( wp_get_theme( get_template() )->get( 'AuthorURI' ) ); ?>" rel="author"><?php esc_html_e( 'Kirill Aleksandrov', 'quiet-gazette' ); ?></a></span>
         <?php endif; ?>
     </div>
 </footer>
+</div>
 <?php wp_footer(); ?>
 </body>
 </html>

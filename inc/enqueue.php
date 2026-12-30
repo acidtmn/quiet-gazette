@@ -25,6 +25,13 @@ function tl_theme_enqueue_assets() {
         $theme->get( 'Version' )
     );
 
+    wp_enqueue_style(
+        'tl-theme-blocks',
+        get_template_directory_uri() . '/assets/css/blocks.css',
+        array( 'tl-theme-main' ),
+        $theme->get( 'Version' )
+    );
+
     /* Небольшой локальный сценарий отвечает только за меню, поиск и копирование ссылки. */
     wp_enqueue_script(
         'tl-theme-script',

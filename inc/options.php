@@ -88,12 +88,12 @@ function tl_theme_get_channels() {
 /**
  * Применяем акцент как к кнопкам, так и к ссылкам с читаемым цветом текста.
  *
- * @return void
+ * @return string CSS custom properties shared with the block editor.
  */
-function tl_theme_accent_styles() {
+function tl_theme_accent_properties() {
     $accent = sanitize_hex_color( get_theme_mod( 'tl_theme_accent', '#19a9e5' ) );
     if ( ! $accent ) {
-        return;
+        $accent = '#19a9e5';
     }
 
     if ( 4 === strlen( $accent ) ) {
@@ -115,6 +115,10 @@ function tl_theme_accent_styles() {
         $rgb = array_map( static fn( $channel ) => (int) floor( $channel * 0.9 ), $rgb );
     }
     $link = sprintf( '#%02x%02x%02x', ...$rgb );
-    wp_add_inline_style( 'tl-theme-main', ':root{--nbs-blue:' . $accent . ';--nbs-blue-dark:' . $link . ';--tl-accent-text:' . $text . ';}' );
+    return '--nbs-blue:' . $accent . ';--nbs-blue-dark:' . $link . ';--tl-accent-text:' . $text . ';';
+}
+
+function tl_theme_accent_styles() {
+    wp_add_inline_style( 'tl-theme-main', ':root{' . tl_theme_accent_properties() . '}' );
 }
 add_action( 'wp_enqueue_scripts', 'tl_theme_accent_styles', 20 );

@@ -7,6 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /* Каждый подключаемый модуль отвечает только за одну область поведения темы. */
 $tl_theme_modules = array(
     'setup',
+    'blocks',
     'enqueue',
     'customizer',
     'options',

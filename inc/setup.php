@@ -18,6 +18,17 @@ function tl_theme_setup() {
     add_theme_support( 'responsive-embeds' );
     add_theme_support( 'align-wide' );
     add_theme_support( 'editor-styles' );
+    add_theme_support( 'wp-block-styles' );
+    add_theme_support(
+        'custom-header',
+        array(
+            'width'       => 1240,
+            'height'      => 240,
+            'flex-height' => true,
+            'header-text' => false,
+        )
+    );
+    add_theme_support( 'custom-background', array( 'default-color' => 'fbfaf7' ) );
     add_theme_support( 'html5', array( 'comment-list', 'comment-form', 'search-form', 'gallery', 'caption', 'style', 'script' ) );
     add_theme_support(
         'custom-logo',
@@ -30,7 +41,7 @@ function tl_theme_setup() {
     );
 
     /* Редактор использует ту же типографическую основу, что и публичная часть сайта. */
-    add_editor_style( 'assets/css/editor-style.css' );
+    add_editor_style( array( 'assets/css/editor-style.css', 'assets/css/blocks.css' ) );
 
     /* Два меню не смешивают основную навигацию с юридическими ссылками в подвале. */
     register_nav_menus(
@@ -47,7 +58,21 @@ function tl_theme_setup() {
 }
 add_action( 'after_setup_theme', 'tl_theme_setup' );
 
-
+/** Keep the built-in lists available even when the editor adds blocks. */
+function tl_theme_widgets_init() {
+    register_sidebar(
+        array(
+            'name'          => __( 'News sidebar', 'quiet-gazette' ),
+            'id'            => 'quiet-gazette-news',
+            'description'   => __( 'Below the story list and sections on news, archive and article pages.', 'quiet-gazette' ),
+            'before_widget' => '<div id="%1$s" class="nbs-sidebar-panel tl-widget %2$s">',
+            'after_widget'  => '</div>',
+            'before_title'  => '<h2 class="tl-widget-title">',
+            'after_title'   => '</h2>',
+        )
+    );
+}
+add_action( 'widgets_init', 'tl_theme_widgets_init' );
 
 /**
  * Делает автоматические анонсы достаточно короткими для плотной новостной сетки.
